@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { createClient } from '@/lib/supabase'
 import { StorefrontProductCard, type StorefrontProduct } from '@/components/StorefrontProductCard'
 import { StoreHeader } from '@/components/StoreHeader'
+import { StoreFooter } from '@/components/StoreFooter'
 import { useCart } from '@/context/CartContext'
 
 interface Category {
@@ -251,16 +252,7 @@ export default function StorefrontPage() {
         Talk to us
       </a>
 
-      {/* ── Footer ── */}
-      <footer className="store-footer">
-        <div className="store-footer-inner">
-          <span>© {new Date().getFullYear()} PharmaCare · Trusted online pharmacy</span>
-          <div className="store-footer-links">
-            <Link href="/login">Admin Login</Link>
-            <Link href="/admin">Dashboard</Link>
-          </div>
-        </div>
-      </footer>
+      <StoreFooter />
     </div>
   )
 }

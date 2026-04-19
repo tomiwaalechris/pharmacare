@@ -1,10 +1,10 @@
 'use client'
 
 import { useState, useEffect, useMemo } from 'react'
-import Link from 'next/link'
 import { createClient } from '@/lib/supabase'
 import { StorefrontProductCard, type StorefrontProduct } from '@/components/StorefrontProductCard'
 import { StoreHeader } from '@/components/StoreHeader'
+import { StoreFooter } from '@/components/StoreFooter'
 import { useCart } from '@/context/CartContext'
 
 interface Category {
@@ -468,16 +468,7 @@ export default function ShopPage() {
         Talk to us
       </a>
 
-      {/* ── Footer ── */}
-      <footer className="store-footer">
-        <div className="store-footer-inner">
-          <span>© {new Date().getFullYear()} PharmaCare · Trusted online pharmacy</span>
-          <div className="store-footer-links">
-            <Link href="/">Home</Link>
-            <Link href="/login">Admin Login</Link>
-          </div>
-        </div>
-      </footer>
+      <StoreFooter />
     </div>
   )
 }
