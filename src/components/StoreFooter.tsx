@@ -94,7 +94,7 @@ export function StoreFooter() {
             <h4 className="sf-col-title">Services</h4>
             <ul className="sf-links">
               <li><a href="#consult">Teleconsultation</a></li>
-              <li><a href="#">Upload Prescription</a></li>
+              <li><Link href="/account">Upload Prescription</Link></li>
               <li><a href="#">Track My Order</a></li>
               <li><a href="#">Medication Reminders</a></li>
               <li><a href="#">Home Delivery</a></li>

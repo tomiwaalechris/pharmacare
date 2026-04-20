@@ -50,9 +50,9 @@ export function StoreHeader() {
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B1220" strokeWidth="1.8"><path d="M6 6h15l-2 10H8L6 6z"></path><path d="M6 6L5 3H2"></path><circle cx="10" cy="20" r="1.3"></circle><circle cx="18" cy="20" r="1.3"></circle></svg>
               {itemCount > 0 && <span className="D__cart-badge">{itemCount}</span>}
             </button>
-            <Link href="/login" className="D__login">Login</Link>
+            <Link href="/auth/login" className="D__login">Login</Link>
             <a href="#consult" className="D__appt"><span className="av">A</span>Book pharmacist</a>
-            <Link href="/admin" className="D__register">Register</Link>
+            <Link href="/auth/register" className="D__register">Register</Link>
           </div>
         </div>
       </div>
